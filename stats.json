@@ -1,0 +1,37 @@
+{
+ "repo": "6000-latvia-apis-for-agents-by-agentpopulation",
+ "title": "Latvia API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 6033,
+ "unique_urls": 6033,
+ "services": 39,
+ "formats": {
+  "xml": 34,
+  "csv": 2,
+  "json": 5997
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 2644,
+  "Government & Open Data": 1840,
+  "Statistics & Economy": 1538,
+  "Aviation": 11
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `LV` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Latvia_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 6033
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
